@@ -1,0 +1,1 @@
+Before your first tool call, write down what would prove you wrong. Check that first.
